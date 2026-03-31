@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "agent-memory-marketplace"
+version = "1.0.0"
+description = "A peer-to-peer marketplace where autonomous agents trade learned skills and patterns with reputation-based trust"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{name = "Proto Labs", email = "proto.labs.rnd@gmail.com"}]
+keywords = ["agents", "marketplace", "skill-trading", "reputation", "multi-agent"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.scripts]
+agent-marketplace = "agent_memory_marketplace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
