@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import pytest
 
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 from agent_memory_marketplace.agent import Agent
 from agent_memory_marketplace.models import Skill, Trade, TradeStatus
 from agent_memory_marketplace.registry import SkillRegistry
